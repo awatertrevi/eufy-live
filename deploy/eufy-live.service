@@ -1,0 +1,24 @@
+# Example unit: copy the repository to /opt/eufy-live, put your settings in /etc/eufy-live.json,
+# and replace 192.168.1.10 by the address of Home Assistant (which also runs the Eufy add-on).
+[Unit]
+Description=Eufy Live: on-demand live video of Eufy cameras for Home Assistant
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+DynamicUser=true
+ExecStart=/usr/bin/node /opt/eufy-live/eufy-live/server.mjs /etc/eufy-live.json
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+# The last picture of each camera is kept in /var/lib/eufy-live.
+StateDirectory=eufy-live
+# Nothing but Home Assistant may talk to the service, and the service talks to nothing else.
+IPAddressDeny=any
+IPAddressAllow=192.168.1.10/32
+
+[Install]
+WantedBy=multi-user.target

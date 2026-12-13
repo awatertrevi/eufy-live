@@ -1,0 +1,12 @@
+{
+  "eufy_ws": "ws://homeassistant.local:3000",
+  "host": "0.0.0.0",
+  "port": 8791,
+  "allow": "192.168.1.10",
+  "width": 1280,
+  "pause_after": 180,
+  "cameras": [
+    { "name": "doorbell", "serial": "T8210P0000000000" },
+    { "name": "carport", "serial": "T8113N0000000000", "title": "Carport" }
+  ]
+}

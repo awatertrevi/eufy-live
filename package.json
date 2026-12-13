@@ -1,0 +1,27 @@
+{
+  "name": "eufy-live",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live video of Eufy cameras in Home Assistant, only while somebody is watching.",
+  "type": "module",
+  "main": "eufy-live/server.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node eufy-live/server.mjs",
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awatertrevi/eufy-live.git"
+  },
+  "keywords": [
+    "eufy",
+    "eufycam",
+    "homebase",
+    "home-assistant",
+    "live-view"
+  ]
+}

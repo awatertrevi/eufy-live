@@ -1,0 +1,30 @@
+configuration:
+  eufy_ws:
+    name: Eufy Security WS add-on
+    description: Address of the Eufy Security WS add-on. The default is that add-on's own.
+  cameras:
+    name: Cameras
+    description: >-
+      Per camera a name (lowercase, part of the address and of the entity id) and its Eufy serial.
+      Start the add-on with this list empty to have the log list your cameras.
+  width:
+    name: Picture width
+    description: Width of the live picture in pixels.
+  width_shared:
+    name: Picture width while sharing
+    description: Width for a camera opened while another is being watched. Three quarters of the width if left out.
+  pause_after:
+    name: Pause after
+    description: Seconds a battery camera is watched before the card asks whether you are still there.
+  install_card:
+    name: Install the card
+    description: Write the card to /config/www/eufy-live/ at every start.
+  clips_url:
+    name: Eufy Clips address
+    description: Optional. Address of Eufy Clips, for event thumbnails and captions.
+  clips_token:
+    name: Eufy Clips token
+    description: Optional. Access token of Eufy Clips.
+  clips_dashboard:
+    name: Eufy Clips dashboard
+    description: Optional. Dashboard path Eufy Clips is embedded on, for the Recordings button.

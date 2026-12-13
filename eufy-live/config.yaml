@@ -1,0 +1,36 @@
+name: Eufy Live
+version: "0.1.0"
+slug: eufy_live
+description: Live video of Eufy cameras in Home Assistant, only while somebody is watching
+url: https://github.com/awatertrevi/eufy-live
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+map:
+  - type: homeassistant_config
+    read_only: false
+options:
+  eufy_ws: ws://402f1039-eufy-security-ws:3000
+  cameras: []
+  width: 1280
+  pause_after: 180
+  install_card: true
+schema:
+  eufy_ws: str
+  cameras:
+    - name: match(^[a-z0-9][a-z0-9_-]*$)
+      serial: str
+      title: str?
+      entity: str?
+      station: str?
+      battery: bool?
+  width: int(320,2560)
+  width_shared: int(320,2560)?
+  pause_after: int(30,3600)
+  install_card: bool
+  clips_url: url?
+  clips_token: password?
+  clips_dashboard: str?
