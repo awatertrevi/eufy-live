@@ -221,7 +221,9 @@ know about each other:
   camera, and Eufy Clips shows a **Live** button per camera.
 - **Cameras that Eufy Clips records around the clock** (wired cameras, over RTSP): mark them `recorded: true`
   and set `clips_dir`. The live view then reads along with the segment being recorded instead of opening a
-  second connection to the camera, and its tile shows the present.
+  second connection to the camera, and its tile shows the present. Do this for every camera Eufy Clips records:
+  a livestream over P2P and the RTSP recording push each other out, so watching such a camera the ordinary way
+  leaves a gap in its recording.
 
 ## Tests
 
