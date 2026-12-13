@@ -57,8 +57,8 @@ HomeBase 3 neither.
 You need the [Eufy Security WS add-on](https://github.com/bropat/hassio-eufy-security-ws) running with your
 Eufy account. The Eufy integration for Home Assistant is not needed, but does no harm.
 
-1. **Settings → Add-ons → Add-on store → ⋮ → Repositories**, add `https://github.com/awatertrevi/eufy-live`,
-   then install **Eufy Live**.
+1. **Settings → Add-ons → Add-on store → ⋮ → Repositories** (recent versions of Home Assistant call add-ons
+   "apps"), add `https://github.com/awatertrevi/eufy-live`, then install **Eufy Live**.
 2. Start it once with the cameras left empty and open the **Log**: it lists the cameras the Eufy add-on knows,
    ready to paste into the configuration:
 
