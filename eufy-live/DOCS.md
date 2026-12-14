@@ -19,8 +19,10 @@ Live video of Eufy cameras, only while somebody is watching. The full descriptio
 
    Paste them under **Configuration**, give them the names you like (lowercase, no spaces) and restart.
 3. For every camera the log now prints two addresses. Add the integration **MJPEG IP Camera** once per camera
-   with those addresses, named `<Name> live` (`Doorbell live` gives the entity `camera.doorbell_live`).
-   Leave user name and password empty.
+   with those addresses; leave user name and password empty. Home Assistant names the new entity after the
+   address: open the entity's settings and change its entity ID to `camera.<name>_live`, so
+   `camera.doorbell_live` for a camera named `doorbell`. To keep another id, set it as `entity` for that
+   camera in the configuration.
 4. Add the dashboard resource `/local/eufy-live/eufy-live-card.js?v=0.1.0` (JavaScript module). If Home
    Assistant had no `www` directory before, restart Home Assistant once.
 5. Put the cameras on a dashboard:

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Demo picture for Eufy Live: a back garden. A drawing, not footage. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc0ee"/><stop offset="1" stop-color="#e4f1f9"/></linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#77b060"/><stop offset="1" stop-color="#4c8c45"/></linearGradient>
+    <linearGradient id="fence" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98a5c"/><stop offset="1" stop-color="#9c7148"/></linearGradient>
+    <radialGradient id="edge" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+  </defs>
+  <rect width="1280" height="260" fill="url(#sky)"/>
+  <g fill="#3e7c4a"><circle cx="150" cy="120" r="70"/><circle cx="60" cy="150" r="50"/><circle cx="560" cy="130" r="56"/><circle cx="640" cy="150" r="44"/><circle cx="1180" cy="110" r="76"/></g>
+
+  <!-- Fence -->
+  <rect y="150" width="1280" height="130" fill="url(#fence)"/>
+  <g stroke="#86603c" stroke-width="3" opacity=".7"><path d="M40,150V280M100,150V280M160,150V280M220,150V280M280,150V280M340,150V280M400,150V280M460,150V280M520,150V280M580,150V280M640,150V280M700,150V280M760,150V280M820,150V280M880,150V280M940,150V280M1000,150V280M1060,150V280M1120,150V280M1180,150V280M1240,150V280"/></g>
+  <rect y="144" width="1280" height="12" fill="#86603c"/>
+
+  <rect y="280" width="1280" height="440" fill="url(#lawn)"/>
+  <!-- Border along the fence -->
+  <path d="M0,280H1280V312Q960,330 640,314T0,318z" fill="#5a4230"/>
+  <g><circle cx="80" cy="292" r="16" fill="#3a7a47"/><circle cx="76" cy="284" r="6" fill="#ee6d8a"/><circle cx="210" cy="296" r="18" fill="#3a7a47"/><circle cx="216" cy="288" r="6" fill="#f2c14e"/>
+     <circle cx="700" cy="296" r="18" fill="#3a7a47"/><circle cx="694" cy="286" r="6" fill="#f4f0d8"/><circle cx="830" cy="294" r="16" fill="#3a7a47"/><circle cx="836" cy="286" r="6" fill="#ee6d8a"/>
+     <circle cx="1230" cy="296" r="18" fill="#3a7a47"/><circle cx="1224" cy="287" r="6" fill="#f2c14e"/></g>
+
+  <!-- Shed -->
+  <polygon points="300,150 420,96 540,150" fill="#4f5a62"/><rect x="316" y="150" width="208" height="156" fill="#7e9a8c"/>
+  <g stroke="#6b8779" stroke-width="3"><path d="M316,180H524M316,212H524M316,244H524M316,276H524"/></g>
+  <rect x="386" y="190" width="68" height="116" fill="#5d7669"/><circle cx="442" cy="250" r="4" fill="#e8e1c8"/><rect x="472" y="184" width="36" height="34" fill="#33475f"/>
+  <ellipse cx="420" cy="310" rx="130" ry="10" fill="#000" opacity=".15"/>
+
+  <!-- Tree -->
+  <ellipse cx="1010" cy="410" rx="150" ry="22" fill="#000" opacity=".16"/>
+  <path d="M990,400q8,-90 -4,-170h44q-10,80 0,170z" fill="#6a4a36"/>
+  <circle cx="1010" cy="170" r="104" fill="#2f6b3c"/><circle cx="930" cy="214" r="66" fill="#3a7a47"/><circle cx="1096" cy="210" r="70" fill="#3a7a47"/><circle cx="1004" cy="120" r="60" fill="#458a52"/>
+
+  <!-- Ball and washing line -->
+  <ellipse cx="724" cy="470" rx="26" ry="6" fill="#000" opacity=".16"/><circle cx="720" cy="448" r="22" fill="#e5604b"/><path d="M700,440q20,10 40,0" stroke="#f4f0d8" stroke-width="5" fill="none"/>
+
+  <!-- A cat crossing the lawn: only in the picture of an event -->
+  <g id="event" visibility="hidden" transform="translate(330 60)">
+    <ellipse cx="520" cy="560" rx="76" ry="9" fill="#000" opacity=".18"/>
+    <path d="M452,520q-34,-20 -30,-62" stroke="#3b3b40" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <rect x="450" y="496" width="128" height="46" rx="23" fill="#3b3b40"/>
+    <rect x="464" y="528" width="12" height="30" rx="6" fill="#3b3b40"/><rect x="490" y="528" width="12" height="30" rx="6" fill="#2e2e33"/><rect x="536" y="528" width="12" height="30" rx="6" fill="#3b3b40"/><rect x="558" y="528" width="12" height="30" rx="6" fill="#2e2e33"/>
+    <circle cx="588" cy="494" r="26" fill="#3b3b40"/><polygon points="570,478 574,452 590,472" fill="#3b3b40"/><polygon points="592,472 606,452 610,480" fill="#3b3b40"/>
+    <circle cx="582" cy="492" r="4" fill="#d8e36a"/><circle cx="600" cy="492" r="4" fill="#d8e36a"/>
+  </g>
+
+  <!-- Terrace under the camera -->
+  <polygon points="0,560 520,520 640,720 0,720" fill="#c9c3b8"/>
+  <g stroke="#aaa397" stroke-width="3" fill="none"><path d="M0,612L552,574M0,668L590,640M130,550L150,720M270,540L330,720M400,530L500,720"/></g>
+  <ellipse cx="250" cy="668" rx="170" ry="22" fill="#000" opacity=".16"/>
+  <rect x="236" y="592" width="14" height="80" fill="#6a4a36"/><ellipse cx="243" cy="590" rx="130" ry="30" fill="#9c7148"/><ellipse cx="243" cy="584" rx="130" ry="30" fill="#b98a5c"/>
+  <rect x="60" y="600" width="70" height="12" rx="4" fill="#4f5a62"/><rect x="64" y="540" width="10" height="110" fill="#4f5a62"/><rect x="118" y="606" width="8" height="48" fill="#4f5a62"/><rect x="64" y="540" width="62" height="44" rx="6" fill="#62707a"/>
+  <rect x="380" y="614" width="70" height="12" rx="4" fill="#4f5a62"/><rect x="436" y="556" width="10" height="110" fill="#4f5a62"/><rect x="384" y="620" width="8" height="48" fill="#4f5a62"/><rect x="384" y="556" width="62" height="44" rx="6" fill="#62707a"/>
+  <rect width="1280" height="720" fill="url(#edge)"/>
+</svg>

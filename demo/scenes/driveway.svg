@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Demo picture for Eufy Live: a driveway seen from under the eaves. A drawing, not footage. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc0ee"/><stop offset="1" stop-color="#e4f1f9"/></linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fa85a"/><stop offset="1" stop-color="#4c8c45"/></linearGradient>
+    <linearGradient id="drive" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9b6b0"/><stop offset="1" stop-color="#a09c95"/></linearGradient>
+    <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a6fa5"/><stop offset="1" stop-color="#2f4d7c"/></linearGradient>
+    <radialGradient id="edge" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+  </defs>
+  <rect width="1280" height="230" fill="url(#sky)"/>
+  <g fill="#3e7c4a"><circle cx="90" cy="150" r="60"/><circle cx="250" cy="160" r="44"/><circle cx="430" cy="146" r="58"/><circle cx="640" cy="162" r="42"/><circle cx="820" cy="148" r="56"/><circle cx="1010" cy="160" r="46"/><circle cx="1190" cy="150" r="58"/></g>
+  <rect y="168" width="1280" height="40" fill="#2f6b3c"/>
+  <rect y="204" width="1280" height="50" fill="#74767a"/>
+  <g fill="#e6e6e4"><rect x="40" y="226" width="70" height="5"/><rect x="200" y="226" width="70" height="5"/><rect x="360" y="226" width="70" height="5"/><rect x="520" y="226" width="70" height="5"/><rect x="680" y="226" width="70" height="5"/><rect x="840" y="226" width="70" height="5"/><rect x="1000" y="226" width="70" height="5"/><rect x="1160" y="226" width="70" height="5"/></g>
+  <rect y="254" width="1280" height="18" fill="#cdcbc6"/>
+  <rect y="272" width="1280" height="448" fill="url(#lawn)"/>
+
+  <!-- A delivery van at the kerb: only in the picture of an event -->
+  <g id="event" visibility="hidden" transform="translate(420 0)">
+    <rect x="300" y="176" width="210" height="74" rx="8" fill="#f4f4f2"/><path d="M510,196h44l28,28v26h-72z" fill="#e9e9e6"/>
+    <path d="M518,202h32l20,22h-52z" fill="#3f5878"/><rect x="300" y="236" width="282" height="8" fill="#d9a441"/>
+    <circle cx="352" cy="252" r="17" fill="#22252b"/><circle cx="352" cy="252" r="7" fill="#9aa0a8"/><circle cx="536" cy="252" r="17" fill="#22252b"/><circle cx="536" cy="252" r="7" fill="#9aa0a8"/>
+  </g>
+
+  <polygon points="470,272 790,272 1130,720 110,720" fill="url(#drive)"/>
+  <g stroke="#8f8b84" stroke-width="3" fill="none" opacity=".7"><path d="M443,310H819M407,360H857M360,424H905M300,506H967M225,610H1046"/><path d="M630,272L620,720M550,272L360,720M710,272L880,720"/></g>
+
+  <!-- Letterbox by the pavement -->
+  <rect x="330" y="252" width="8" height="52" fill="#4b4f57"/><rect x="314" y="232" width="40" height="26" rx="5" fill="#2f4d7c"/><rect x="350" y="228" width="5" height="16" fill="#d9523f"/>
+
+  <!-- The car -->
+  <ellipse cx="640" cy="600" rx="250" ry="26" fill="#000" opacity=".22"/>
+  <rect x="424" y="500" width="50" height="96" rx="16" fill="#1c1e23"/><rect x="806" y="500" width="50" height="96" rx="16" fill="#1c1e23"/>
+  <path d="M440,470q0,-34 34,-40l36,-84q12,-28 44,-28h172q32,0 44,28l36,84q34,6 34,40v84q0,16 -16,16h-368q-16,0 -16,-16z" fill="url(#paint)"/>
+  <path d="M524,346q8,-14 26,-14h180q18,0 26,14l30,78h-292z" fill="#243247"/>
+  <path d="M540,350q6,-8 18,-8h70l-22,74h-90z" fill="#5d7ea0" opacity=".55"/>
+  <rect x="436" y="408" width="38" height="20" rx="8" fill="#2f4d7c"/><rect x="806" y="408" width="38" height="20" rx="8" fill="#2f4d7c"/>
+  <rect x="458" y="456" width="86" height="30" rx="14" fill="#f4f0d8"/><rect x="736" y="456" width="86" height="30" rx="14" fill="#f4f0d8"/>
+  <rect x="566" y="462" width="148" height="34" rx="8" fill="#1d2a40"/><g stroke="#3a5378" stroke-width="3"><path d="M576,472H704M576,484H704"/></g>
+  <rect x="592" y="520" width="96" height="26" rx="4" fill="#eceae4"/>
+  <rect x="440" y="540" width="400" height="16" rx="8" fill="#22324e"/>
+
+  <!-- The house the camera hangs on -->
+  <polygon points="1130,0 1280,0 1280,720 1210,720" fill="#a85f44"/>
+  <g stroke="#8e4d36" stroke-width="3" opacity=".8"><path d="M1140,60L1280,50M1150,130L1280,116M1160,200L1280,184M1170,270L1280,254M1180,340L1280,326M1188,410L1280,398M1196,480L1280,470M1202,550L1280,542M1208,620L1280,614"/></g>
+  <polygon points="1196,300 1262,292 1262,420 1206,424" fill="#eae6dc"/><polygon points="1204,310 1254,304 1254,410 1212,414" fill="#33475f"/>
+  <rect width="1280" height="720" fill="url(#edge)"/>
+</svg>

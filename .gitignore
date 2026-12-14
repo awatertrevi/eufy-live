@@ -2,3 +2,4 @@ node_modules/
 state/
 config.json
 .env
+demo/.run/

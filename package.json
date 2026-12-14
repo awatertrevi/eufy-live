@@ -10,7 +10,8 @@
   },
   "scripts": {
     "start": "node eufy-live/server.mjs",
-    "test": "node --test test/"
+    "test": "node --test test/",
+    "demo": "node demo/demo.mjs"
   },
   "license": "MIT",
   "repository": {
