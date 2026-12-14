@@ -7,6 +7,10 @@ Tap a camera and you are watching it: as a card, as a tile in an overview, or as
 element. Close the pop-up, leave the dashboard, switch to another tab or kill the browser, and the camera is
 told to stop.
 
+![An overview with a tile per camera: its last picture, when it was watched and its battery level](docs/screenshots/overview.png)
+
+<sub>The screenshots show the real card in Home Assistant on demo data: the camera pictures are drawings, not footage.</sub>
+
 - **Battery cameras stay asleep** until somebody opens them. Overviews show the last picture from disk and
   never wake a camera.
 - **Works in WebKit**, the engine of Safari and of the iPhone and Mac apps, where a camera stream often shows
@@ -73,16 +77,19 @@ Eufy account. The Eufy integration for Home Assistant is not needed, but does no
    `name` becomes part of the address and of the entity id, so keep it short and lowercase. Restart the add-on.
    Which HomeBase a camera is on, and whether it runs on a battery, is asked from the camera.
 3. Per camera, add the integration **MJPEG IP Camera** (Settings → Devices & services → Add integration) with
-   the two addresses the log prints for it, and name it `<Name> live`, for instance `Doorbell live`:
+   the two addresses the log prints for it:
 
    | Field | Value |
    | --- | --- |
-   | Name | `Doorbell live` (gives the entity `camera.doorbell_live`) |
    | MJPEG URL | `http://<add-on host>:8791/doorbell/live.mjpeg` |
    | Still image URL | `http://<add-on host>:8791/doorbell/latest.jpg` |
 
-   Leave user name and password empty. If you prefer other entity ids, set `entity` per camera in the add-on
-   configuration so the card knows which entity is which camera.
+   Leave user name and password empty. Home Assistant names the new entity after the address, something like
+   `camera.<add-on host>_8791_doorbell_live_mjpeg`. Open the entity's settings and change its entity ID to
+   `camera.doorbell_live`, which is the id the card expects for a camera named `doorbell`. (A version of Home
+   Assistant that asks for a name here gives that id at once if you enter `Doorbell live`.) To keep another
+   entity id, set it as `entity` for that camera in the add-on configuration, so the card knows which entity
+   is which camera.
 4. Add the card as a dashboard resource (Settings → Dashboards → ⋮ → Resources → Add resource, JavaScript
    module): `/local/eufy-live/eufy-live-card.js?v=0.1.0`. The add-on puts the file there. If your Home
    Assistant had no `www` directory before, restart Home Assistant once.
@@ -113,6 +120,13 @@ groups:
 
 Each tile shows the camera's last picture and says what it is: "Watched 12 min ago", or with
 [Eufy Clips](#with-eufy-clips) "Person at 14:31". A tap opens the live view as a pop-up.
+
+![A doorbell live in a pop-up over the dashboard](docs/screenshots/live.png)
+
+<p>
+  <img src="docs/screenshots/phone-overview.png" width="260" alt="The overview on a phone">
+  <img src="docs/screenshots/phone-live.png" width="260" alt="A camera live on a phone">
+</p>
 
 One tile, or one camera live in place:
 
@@ -155,6 +169,8 @@ asking the Eufy add-on whether the camera is still streaming:
 | The pop-up is left open | 3 min, then "Paused to save the battery. Tap to keep watching." |
 | Anything other than the card keeps reading the stream | 3.5 min |
 | The service is stopped or restarted while somebody watches | at once |
+
+![A live view that paused itself: "Paused to save the battery. Tap to keep watching."](docs/screenshots/paused.png)
 
 `pause_after` sets the three minutes. Cameras on mains power are not paused. Tiles and state icons show a
 picture kept on disk; refreshing them wakes nothing.
@@ -213,6 +229,8 @@ on Home Assistant.
 [Eufy Clips](https://github.com/awatertrevi/eufy-clips) shows the recorded clips of the same cameras. The two
 know about each other:
 
+![The overview next to Eufy Clips: tiles say "Person 3 min ago" and have a button to the recordings](docs/screenshots/with-eufy-clips.png)
+
 - **Stills and captions**: with `clips_dir` (Eufy Clips' data directory on the same machine) or `clips_url`
   and `clips_token` (Eufy Clips elsewhere), a tile shows the newest event thumbnail and says "Person at
   14:31". Reading those never wakes a camera.
@@ -224,6 +242,21 @@ know about each other:
   second connection to the camera, and its tile shows the present. Do this for every camera Eufy Clips records:
   a livestream over P2P and the RTSP recording push each other out, so watching such a camera the ordinary way
   leaves a gap in its recording.
+
+## Demo
+
+To try the card without a camera in the house, or to work on it, there is a demo: a stand-in for the Eufy
+add-on that sends drawn pictures as video, with the wake-up time of a battery camera.
+
+```sh
+npm run demo                    # the service with five cameras that do not exist
+node demo/home-assistant.mjs    # a throwaway Home Assistant in Docker, set up to show them
+```
+
+The second command prints the address and the login. `npm run demo -- --clips` adds what Eufy Clips would:
+event stills and the Recordings button. `node demo/home-assistant.mjs stop` removes the container again. The
+screenshots in this README are taken from it by `node demo/screenshots.mjs`. Needs ffmpeg, and Docker for
+Home Assistant.
 
 ## Tests
 
