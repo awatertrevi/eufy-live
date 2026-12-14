@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Demo picture for Eufy Live: a hallway. A drawing, not footage. -->
+  <defs>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98a5c"/><stop offset="1" stop-color="#8f6740"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1ece2"/><stop offset="1" stop-color="#e2dccf"/></linearGradient>
+    <radialGradient id="edge" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".34"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#e6e0d4"/>
+  <polygon points="0,0 1280,0 880,150 400,150" fill="#fbf9f4"/>
+  <polygon points="0,0 400,150 400,500 0,720" fill="#ded7c8"/>
+  <polygon points="1280,0 880,150 880,500 1280,720" fill="#d6cfbf"/>
+  <rect x="400" y="150" width="480" height="350" fill="url(#wall)"/>
+  <polygon points="400,500 880,500 1280,720 0,720" fill="url(#floor)"/>
+  <g stroke="#7b5836" stroke-width="2" opacity=".5"><path d="M460,500L120,720M520,500L330,720M580,500L540,720M640,500L640,720M700,500L750,720M760,500L960,720M820,500L1170,720"/></g>
+  <polygon points="400,488 880,488 880,500 400,500" fill="#c9c1b0"/>
+
+  <!-- Ceiling lamp -->
+  <rect x="636" y="40" width="8" height="46" fill="#8e949b"/><polygon points="596,118 684,118 664,84 616,84" fill="#e8c35a"/><ellipse cx="640" cy="118" rx="44" ry="7" fill="#fdf3c4"/>
+
+  <!-- Front door -->
+  <rect x="566" y="212" width="148" height="288" fill="#d9d2c2"/>
+  <rect x="578" y="222" width="124" height="278" fill="#2f6f73"/>
+  <rect x="596" y="240" width="38" height="44" fill="#bfe1ea"/><rect x="646" y="240" width="38" height="44" fill="#bfe1ea"/><rect x="596" y="294" width="38" height="44" fill="#bfe1ea"/><rect x="646" y="294" width="38" height="44" fill="#bfe1ea"/>
+  <rect x="596" y="362" width="88" height="118" fill="#286165"/>
+  <circle cx="690" cy="378" r="6" fill="#e8c35a"/>
+  <rect x="590" y="492" width="100" height="10" fill="#6f6a60"/>
+
+  <!-- Coat rack on the left wall -->
+  <polygon points="60,222 360,272 360,284 60,236" fill="#7b5836"/>
+  <path d="M110,244q-34,90 -22,238l70,-22q-10,-120 8,-208z" fill="#2f5d9c"/>
+  <path d="M196,258q-24,80 -14,186l56,-16q-8,-90 8,-162z" fill="#e2a13a"/>
+  <path d="M278,272q-18,60 -10,140l44,-12q-6,-70 6,-122z" fill="#3f8f6c"/>
+
+  <!-- Picture and light switch on the right wall -->
+  <polygon points="960,196 1190,132 1190,300 960,330" fill="#f4f0e6"/><polygon points="974,210 1176,154 1176,286 974,316" fill="#9ccbe6"/>
+  <polygon points="974,316 1040,250 1090,290 1130,246 1176,286" fill="#5e9a68"/><circle cx="1010" cy="236" r="14" fill="#f6d77a"/>
+  <polygon points="908,300 928,296 928,332 908,336" fill="#f4f0e6"/><polygon points="914,308 922,306 922,324 914,326" fill="#e2a13a"/>
+
+  <!-- Runner -->
+  <polygon points="540,512 740,512 900,700 380,700" fill="#b84a44"/><polygon points="556,524 724,524 860,688 420,688" fill="none" stroke="#f0d9b0" stroke-width="5"/>
+  <polygon points="590,548 690,548 770,660 510,660" fill="none" stroke="#d98a6a" stroke-width="4"/>
+
+  <!-- Side table with a plant -->
+  <ellipse cx="1010" cy="634" rx="120" ry="12" fill="#000" opacity=".18"/>
+  <polygon points="930,520 1100,548 1100,562 930,534" fill="#6a4a36"/><rect x="938" y="532" width="9" height="84" fill="#5a3d2c"/><rect x="1086" y="558" width="9" height="84" fill="#5a3d2c"/>
+  <polygon points="996,486 1040,492 1034,534 1002,530" fill="#c97a48"/>
+  <circle cx="1016" cy="462" r="26" fill="#3a7a47"/><circle cx="996" cy="474" r="18" fill="#2f6b3c"/><circle cx="1038" cy="476" r="18" fill="#458a52"/>
+  <rect width="1280" height="720" fill="url(#edge)"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Demo picture for Eufy Live: a garage seen from a corner of the ceiling. A drawing, not footage. -->
+  <defs>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9da2"/><stop offset="1" stop-color="#787b81"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e4e2"/><stop offset="1" stop-color="#cfd1cf"/></linearGradient>
+    <radialGradient id="edge" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#c6c8c7"/>
+  <polygon points="0,0 1280,0 1010,110 270,110" fill="#eef0ee"/>
+  <polygon points="0,0 270,110 270,470 0,720" fill="#bfc1c0"/>
+  <polygon points="1280,0 1010,110 1010,470 1280,720" fill="#b4b6b5"/>
+  <rect x="270" y="110" width="740" height="360" fill="url(#back)"/>
+  <polygon points="270,470 1010,470 1280,720 0,720" fill="url(#floor)"/>
+  <rect x="470" y="50" width="340" height="14" rx="7" fill="#fdfdf6"/><rect x="470" y="42" width="340" height="10" rx="4" fill="#d5d7d4"/>
+
+  <!-- Pegboard -->
+  <rect x="330" y="160" width="250" height="150" fill="#c9b594"/>
+  <g fill="#8d7c60" opacity=".5"><circle cx="350" cy="180" r="2"/><circle cx="380" cy="180" r="2"/><circle cx="410" cy="180" r="2"/><circle cx="440" cy="180" r="2"/><circle cx="470" cy="180" r="2"/><circle cx="500" cy="180" r="2"/><circle cx="530" cy="180" r="2"/><circle cx="560" cy="180" r="2"/><circle cx="350" cy="290" r="2"/><circle cx="380" cy="290" r="2"/><circle cx="410" cy="290" r="2"/><circle cx="440" cy="290" r="2"/><circle cx="470" cy="290" r="2"/><circle cx="500" cy="290" r="2"/><circle cx="530" cy="290" r="2"/><circle cx="560" cy="290" r="2"/></g>
+  <rect x="356" y="186" width="8" height="84" fill="#5a5f66"/><rect x="346" y="182" width="28" height="16" rx="3" fill="#d9523f"/>
+  <rect x="400" y="190" width="6" height="74" fill="#8e949b"/><rect x="394" y="258" width="18" height="30" rx="4" fill="#2f4d7c"/>
+  <rect x="440" y="190" width="6" height="60" fill="#8e949b"/><rect x="434" y="246" width="18" height="34" rx="4" fill="#d9a441"/>
+  <path d="M486,192v70M478,192h16" stroke="#5a5f66" stroke-width="6" fill="none"/>
+  <circle cx="536" cy="222" r="26" fill="none" stroke="#3b3f46" stroke-width="7"/>
+
+  <!-- Workbench -->
+  <rect x="320" y="352" width="280" height="16" fill="#9c7148"/><rect x="330" y="368" width="12" height="96" fill="#7b5836"/><rect x="578" y="368" width="12" height="96" fill="#7b5836"/><rect x="330" y="420" width="260" height="8" fill="#7b5836"/>
+  <rect x="350" y="328" width="56" height="24" rx="3" fill="#d9523f"/><rect x="430" y="334" width="70" height="18" rx="3" fill="#2f6b8a"/>
+
+  <!-- Shelves -->
+  <g fill="#6f757c"><rect x="660" y="150" width="8" height="318"/><rect x="942" y="150" width="8" height="318"/><rect x="660" y="230" width="290" height="8"/><rect x="660" y="318" width="290" height="8"/><rect x="660" y="404" width="290" height="8"/></g>
+  <rect x="684" y="180" width="70" height="50" fill="#cda06a"/><rect x="770" y="192" width="52" height="38" fill="#2f6b8a"/><rect x="838" y="176" width="86" height="54" fill="#cda06a"/><rect x="846" y="196" width="70" height="8" fill="#b3854f"/>
+  <rect x="680" y="270" width="92" height="48" fill="#4a8f5c"/><rect x="790" y="282" width="46" height="36" fill="#cda06a"/><rect x="852" y="266" width="74" height="52" fill="#d9a441"/>
+  <rect x="684" y="356" width="60" height="48" fill="#cda06a"/><rect x="760" y="366" width="96" height="38" fill="#4f5a62"/><rect x="872" y="352" width="56" height="52" fill="#d9523f"/>
+
+  <!-- Bicycle -->
+  <ellipse cx="1010" cy="640" rx="190" ry="14" fill="#000" opacity=".2"/>
+  <g fill="none" stroke="#23262c" stroke-width="9"><circle cx="910" cy="570" r="64"/><circle cx="1112" cy="570" r="64"/></g>
+  <g fill="none" stroke="#d9523f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"><path d="M910,570L972,474L1066,474L1004,570zM972,474L1004,570M1066,474L1112,570M1058,452L1066,474"/></g>
+  <path d="M950,458h44" stroke="#23262c" stroke-width="10" stroke-linecap="round"/><path d="M1040,446h36" stroke="#23262c" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1004" cy="570" r="12" fill="#23262c"/>
+
+  <ellipse cx="520" cy="610" rx="120" ry="18" fill="#000" opacity=".1"/>
+  <rect width="1280" height="720" fill="url(#edge)"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 960" width="1280" height="960">
+  <!-- Demo picture for Eufy Live: what a doorbell might see. A drawing, not footage. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86bdee"/><stop offset="1" stop-color="#e2f0f9"/></linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aa457"/><stop offset="1" stop-color="#4f8f48"/></linearGradient>
+    <linearGradient id="post" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfc8bc"/><stop offset=".5" stop-color="#ece7de"/><stop offset="1" stop-color="#bdb5a8"/></linearGradient>
+    <radialGradient id="edge" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+  </defs>
+  <rect width="1280" height="560" fill="url(#sky)"/>
+  <g fill="#fff" opacity=".7"><ellipse cx="300" cy="120" rx="120" ry="26"/><ellipse cx="380" cy="100" rx="80" ry="24"/><ellipse cx="960" cy="170" rx="140" ry="24"/></g>
+
+  <!-- Houses across the street -->
+  <g>
+    <rect x="60" y="330" width="210" height="190" fill="#d7a98a"/><polygon points="40,330 165,240 290,330" fill="#8a4a36"/>
+    <rect x="95" y="410" width="46" height="110" fill="#5e4034"/><rect x="180" y="370" width="56" height="60" fill="#3f5878"/>
+    <rect x="300" y="330" width="250" height="190" fill="#bfc6cf"/><polygon points="280,330 425,238 570,330" fill="#55616e"/>
+    <rect x="335" y="368" width="56" height="60" fill="#3f5878"/><rect x="410" y="410" width="46" height="110" fill="#6b4336"/><rect x="480" y="368" width="50" height="60" fill="#3f5878"/>
+    <rect x="590" y="330" width="250" height="190" fill="#e3d2a6"/><polygon points="570,330 715,238 860,330" fill="#96603f"/>
+    <rect x="622" y="368" width="56" height="60" fill="#3f5878"/><rect x="700" y="410" width="46" height="110" fill="#5e4034"/><rect x="768" y="368" width="50" height="60" fill="#3f5878"/>
+    <rect x="880" y="330" width="250" height="190" fill="#a9b7a4"/><polygon points="860,330 1005,238 1150,330" fill="#4f5a50"/>
+    <rect x="912" y="368" width="56" height="60" fill="#3f5878"/><rect x="990" y="410" width="46" height="110" fill="#6b4336"/><rect x="1058" y="368" width="50" height="60" fill="#3f5878"/>
+    <rect x="1170" y="330" width="110" height="190" fill="#d4a996"/><polygon points="1150,330 1280,246 1280,330" fill="#74463a"/>
+  </g>
+
+  <!-- Street and pavement -->
+  <rect y="520" width="1280" height="26" fill="#c2c2c0"/>
+  <rect y="546" width="1280" height="64" fill="#77797d"/>
+  <g fill="#e8e8e6"><rect x="60" y="574" width="90" height="6"/><rect x="250" y="574" width="90" height="6"/><rect x="440" y="574" width="90" height="6"/><rect x="630" y="574" width="90" height="6"/><rect x="820" y="574" width="90" height="6"/><rect x="1010" y="574" width="90" height="6"/><rect x="1200" y="574" width="80" height="6"/></g>
+  <rect y="610" width="1280" height="24" fill="#cfcdc8"/>
+
+  <!-- Front garden -->
+  <rect y="634" width="1280" height="326" fill="url(#lawn)"/>
+  <polygon points="560,634 720,634 1010,960 270,960" fill="#d9d0c0"/>
+  <g stroke="#bdb3a1" stroke-width="4" fill="none"><path d="M534,664H746M498,704H782M454,754H826M400,814H880M338,884H942"/></g>
+  <rect x="-20" y="622" width="560" height="78" rx="26" fill="#2f6b3c"/><rect x="-20" y="622" width="560" height="26" rx="13" fill="#3c7d49"/>
+  <rect x="742" y="622" width="560" height="78" rx="26" fill="#2f6b3c"/><rect x="742" y="622" width="560" height="26" rx="13" fill="#3c7d49"/>
+  <rect x="1094" y="520" width="18" height="110" fill="#6a4a36"/>
+  <circle cx="1100" cy="470" r="74" fill="#2f6b3c"/><circle cx="1150" cy="505" r="52" fill="#3a7a47"/><circle cx="1050" cy="512" r="46" fill="#3a7a47"/>
+  <g><polygon points="1020,830 1108,830 1096,912 1032,912" fill="#b96a3d"/><rect x="1012" y="818" width="104" height="18" rx="6" fill="#c97a48"/>
+     <circle cx="1064" cy="792" r="44" fill="#3a7a47"/><circle cx="1040" cy="776" r="10" fill="#ee6d8a"/><circle cx="1084" cy="770" r="10" fill="#f2c14e"/><circle cx="1070" cy="800" r="9" fill="#ee6d8a"/></g>
+
+  <!-- A visitor with a parcel: only in the picture of an event -->
+  <g id="event" visibility="hidden">
+    <ellipse cx="640" cy="938" rx="120" ry="16" fill="#000" opacity=".18"/>
+    <rect x="590" y="690" width="46" height="240" rx="10" fill="#27324a"/><rect x="644" y="690" width="46" height="240" rx="10" fill="#27324a"/>
+    <rect x="580" y="916" width="60" height="24" rx="10" fill="#1b1f2a"/><rect x="640" y="916" width="60" height="24" rx="10" fill="#1b1f2a"/>
+    <rect x="548" y="500" width="40" height="170" rx="20" fill="#d9523f"/><rect x="692" y="500" width="40" height="170" rx="20" fill="#d9523f"/>
+    <rect x="572" y="480" width="136" height="236" rx="46" fill="#e5604b"/>
+    <rect x="616" y="452" width="48" height="44" fill="#e2b48f"/>
+    <circle cx="640" cy="414" r="54" fill="#edc19c"/>
+    <path d="M586,410a54,54 0 0 1 108,0q-54,-26 -108,0z" fill="#3c2c24"/>
+    <rect x="578" y="572" width="124" height="96" rx="6" fill="#cda06a"/><rect x="633" y="572" width="14" height="96" fill="#b3854f"/><rect x="578" y="612" width="124" height="12" fill="#b3854f"/>
+    <circle cx="582" cy="646" r="20" fill="#edc19c"/><circle cx="698" cy="646" r="20" fill="#edc19c"/>
+  </g>
+
+  <!-- The porch the doorbell looks out from -->
+  <rect x="0" y="0" width="74" height="960" fill="url(#post)"/><rect x="74" y="0" width="10" height="960" fill="#9c958a" opacity=".6"/>
+  <rect x="1206" y="0" width="74" height="960" fill="url(#post)"/><rect x="1196" y="0" width="10" height="960" fill="#9c958a" opacity=".6"/>
+  <rect width="1280" height="960" fill="url(#edge)"/>
+</svg>
